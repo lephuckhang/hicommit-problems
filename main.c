@@ -1,16 +1,17 @@
 #include <stdio.h>
 
 int main(void) {
-    int n;
+    int n, i = 1;
     long long s = 0;
 
     scanf("%d", &n);
 
-    for (int i = 1; i < n; i++) {
+    while (i <= n) {
         s += i;
+        i++;
     }
 
-    printf("%lld", s);
+    printf("%lld\n", s);
 
     return 0;
 }
