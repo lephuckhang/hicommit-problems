@@ -3,11 +3,13 @@
 int main(void) {
     int a, b;
     scanf("%d%d", &a, &b);
+
     while (b != 0) {
-        int r = a % b;
         a = b;
+        int r = a % b;
         b = r;
     }
+
     printf("%d", a);
     return 0;
 }
