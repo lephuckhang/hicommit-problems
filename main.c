@@ -6,7 +6,7 @@ int main(void) {
         for (int j = 0; j < n; j++) {
             printf("*");
         }
-        if (i < m - 1) printf("\n");
+        /* missing separator */
     }
     return 0;
 }
