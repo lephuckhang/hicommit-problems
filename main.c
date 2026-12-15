@@ -7,6 +7,6 @@ int subtract(int a, int b) {
 int main(void) {
     int a, b;
     scanf("%d%d", &a, &b);
-    printf("%d", subtract(a, b));
+    printf("%d", subtract(b, a));
     return 0;
 }
