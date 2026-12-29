@@ -1,15 +1,18 @@
 #include <stdio.h>
 
-int increase(int x, int k) {
-    return x + k;
-}
+int increase(int value, int step);
 
 int main(void) {
-    int x, k;
-    scanf("%d%d", &x, &k);
+    int original, delta;
+    scanf("%d%d", &original, &delta);
 
-    int y = increase(k, x);
-    printf("%d %d", x, y);
+    int updated = increase(original, delta);
+    printf("%d %d\n", original, updated);
 
     return 0;
+}
+
+int increase(int value, int step) {
+    value += step;
+    return value;
 }
