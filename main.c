@@ -1,8 +1,10 @@
 #include <stdio.h>
 
-void swap(int *a, int *b) {
-    (void)a;
-    (void)b;
+int swap(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+    return 0;
 }
 
 int main(void) {
@@ -10,6 +12,6 @@ int main(void) {
     scanf("%d%d", &a, &b);
 
     swap(&a, &b);
-    printf("%d %d", b, a);
+    printf("%d %d", a, b);
     return 0;
 }
