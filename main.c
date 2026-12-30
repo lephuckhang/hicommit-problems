@@ -1,11 +1,21 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
-int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
+int digitSum(int n) {
+    int sum = 0;
+    while (n > 0) {
+        sum += n % 10;
+        n /= 10;
+    }
+    return sum;
+}
+
+int main(void) {
+    int a, b;
+    scanf("%d%d", &a, &b);
+
+    int s1 = digitSum(a);
+    int s2 = digitSum(b);
+    printf("%d %d", s1, s2);
 
     return 0;
 }
