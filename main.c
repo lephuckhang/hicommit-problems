@@ -14,7 +14,7 @@ int main(void) {
     scanf("%d%d", &a, &b);
 
     int s1 = digitSum(a);
-    int s2 = digitSum(b);
+    int s2 = digitSum(a);
     printf("%d %d", s1, s2);
 
     return 0;
