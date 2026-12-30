@@ -1,8 +1,11 @@
 #include <stdio.h>
 
 void swap(int *a, int *b) {
-    *a = *b;
-    *b = *a;
+    if (*a > *b) {
+        int temp = *a;
+        *a = *b;
+        *b = temp;
+    }
 }
 
 int main(void) {
