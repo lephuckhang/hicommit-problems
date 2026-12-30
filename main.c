@@ -5,7 +5,11 @@ int max2(int a, int b) {
 }
 
 int max3(int a, int b, int c) {
-    return max2(a, b);
+    int m = max2(a, b);
+
+    max2(m, c);
+
+    return m;
 }
 
 int main(void) {
