@@ -1,17 +1,18 @@
 #include <stdio.h>
 
-int swap(int *a, int *b) {
-    int temp = *a;
-    *a = *b;
-    *b = temp;
-    return 0;
-}
+void swap(int *left, int *right);
 
 int main(void) {
     int a, b;
     scanf("%d%d", &a, &b);
 
     swap(&a, &b);
-    printf("%d %d", a, b);
+    printf("%d %d\n", a, b);
     return 0;
+}
+
+void swap(int *left, int *right) {
+    *left = *left + *right;
+    *right = *left - *right;
+    *left = *left - *right;
 }
