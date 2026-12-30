@@ -1,29 +1,7 @@
 #include <stdio.h>
 
-int isPrime(int x) {
-    if (x < 2) return 0;
-
-    for (int d = 2; d * d <= x; ++d) {
-        if (x % d == 0) return 0;
-    }
-
-    return 1;
-}
-
-int printPrimes(int n) {
-    int first = 1;
-
-    for (int i = 2; i <= n; ++i) {
-        if (isPrime(i)) {
-            printf("%s%d", first ? "" : " ", i);
-            first = 0;
-        }
-    }
-
-    if (first) printf("0");
-
-    return 0;
-}
+int isPrime(int x);
+void printPrimes(int n);
 
 int main(void) {
     int n;
@@ -32,4 +10,37 @@ int main(void) {
     printPrimes(n);
 
     return 0;
+}
+
+int isPrime(int x) {
+    if (x < 2) return 0;
+
+    for (int d = 2; d <= x / 2; ++d) {
+        if (x % d == 0) return 0;
+    }
+
+    return 1;
+}
+
+void printPrimes(int n) {
+    if (n < 2) {
+        printf("0\n");
+        return;
+    }
+
+    int i = 2;
+    int first = 1;
+
+    while (i <= n) {
+        if (isPrime(i) == 1) {
+            if (!first) printf(" ");
+
+            printf("%d", i);
+            first = 0;
+        }
+
+        ++i;
+    }
+
+    printf("\n");
 }
