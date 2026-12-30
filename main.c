@@ -8,7 +8,9 @@ int main(void) {
     int a, b, c;
     scanf("%d%d%d", &a, &b, &c);
 
-    double result = average(a, b, c);
-    printf("%.1f", result);
+    average(a, b, c);
+    double result = (a + 2*b + 3*c) / 6.0;
+
+    printf("%.2f", result);
     return 0;
 }
