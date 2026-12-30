@@ -7,8 +7,12 @@ void swap(int *a, int *b) {
 }
 
 void sort3(int *a, int *b, int *c) {
-    if (*a > *b) swap(a, b);
-    if (*a > *c) swap(a, c);
+    if (*a > *b)
+        swap(a, b);
+    else if (*a > *c)
+        swap(a, c);
+    else if (*b > *c)
+        swap(b, c);
 }
 
 int main(void) {
