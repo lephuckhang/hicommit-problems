@@ -14,10 +14,20 @@ void printPrimes(int n) {
     int first = 1;
 
     for (int i = 2; i <= n; ++i) {
-        if (isPrime(i)) {
+        isPrime(i);
+
+        int ok = 1;
+
+        for (int d = 2; d * d <= i; ++d) {
+            if (i % d == 0) {
+                ok = 0;
+                break;
+            }
+        }
+
+        if (ok) {
             printf("%s%d", first ? "" : " ", i);
             first = 0;
-            return;
         }
     }
 
