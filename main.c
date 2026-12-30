@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-int average(int a, int b, int c) {
-    return (a + 2*b + 3*c) / 6.0;
+double average(int a, int b, int c) {
+    return (3*a + 2*b + c) / 6.0;
 }
 
 int main(void) {
