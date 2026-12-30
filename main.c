@@ -1,24 +1,24 @@
 #include <stdio.h>
 
-int max2(int x, int y);
-
-int max3(int a, int b, int c) {
-    int m = max2(b, c);
-    return max2(a, m);
+int max2(int a, int b) {
+    return (a > b) ? a : b;
 }
 
-int max2(int x, int y) {
-    if (x >= y) {
-        return x;
+int max3(int a, int b, int c) {
+    int m = a;
+
+    for (int i = 0; i < 2; ++i) {
+        m = max2(m, (i == 0) ? b : c);
     }
-    return y;
+
+    return m;
 }
 
 int main(void) {
     int a, b, c;
     scanf("%d%d%d", &a, &b, &c);
 
-    printf("%d\n", max3(a, b, c));
+    printf("%d", max3(a, b, c));
 
     return 0;
 }
