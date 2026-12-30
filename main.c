@@ -8,7 +8,7 @@ int main(void) {
     int a, b, c;
     scanf("%d%d%d", &a, &b, &c);
 
-    double result = average(c, b, a);
-    printf("%.2f", result);
+    int result = average(a, b, c);
+    printf("%.2f", (double)result);
     return 0;
 }
