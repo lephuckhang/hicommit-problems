@@ -1,14 +1,13 @@
 #include <stdio.h>
 
 void swap(int *a, int *b) {
-    int temp = *a;
     *a = *b;
-    *b = temp;
+    *b = *a;
 }
 
 void sort3(int *a, int *b, int *c) {
     if (*a > *b) swap(a, b);
-    if (*a > *c) swap(b, b);
+    if (*a > *c) swap(a, c);
     if (*b > *c) swap(b, c);
 }
 
