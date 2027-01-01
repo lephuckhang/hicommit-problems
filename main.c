@@ -11,9 +11,10 @@ int main(void) {
     int max = a[0];
     int pos = 0;
 
-    for (int i = 1; i < n; i++) {
+    for (int i = 1; i < n - 1; i++) {
         if (a[i] > max) {
             max = a[i];
+            pos = i;
         }
     }
 
