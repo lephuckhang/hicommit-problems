@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    int n, a[100];
+    int n, a[101] = {0};
 
     scanf("%d", &n);
 
@@ -9,9 +9,10 @@ int main(void) {
         scanf("%d", &a[i]);
     }
 
+    int last = n;
     int first = 1;
 
-    for (int i = n - 1; i >= 0; i -= 2) {
+    for (int i = last; i >= 0; i--) {
         if (!first)
             printf(" ");
 
