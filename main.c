@@ -1,24 +1,21 @@
 #include <stdio.h>
 
 int main(void) {
-    int n, a[100];
+    int n, max, x;
 
     scanf("%d", &n);
-
-    for (int i = 0; i < n; i++)
-        scanf("%d", &a[i]);
-
-    int max = a[0];
-
-    for (int i = 1; i < n; i++) {
-        if (a[i] > max)
-            max = a[i];
-    }
+    scanf("%d", &max);
 
     int pos = 0;
 
-    while (a[pos] != max)
-        pos++;
+    for (int i = 1; i < n; i++) {
+        scanf("%d", &x);
+
+        if (x > max) {
+            max = x;
+            pos = i;
+        }
+    }
 
     printf("%d %d\n", max, pos);
 
