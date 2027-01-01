@@ -5,7 +5,7 @@ int countEven(int a[], int n) {
 
     for (int i = 0; i < n; i++)
         if (a[i] % 2 == 0)
-            count++;
+            count = 1;
 
     return count;
 }
