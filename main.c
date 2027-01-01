@@ -12,8 +12,9 @@ int main(void) {
     for (int i = 0; i < n; i++) {
         if (a[i] == x) {
             if (found) printf(" ");
-            printf("%d", a[i]);
+            printf("%d", i);
             found = 1;
+            break;
         }
     }
 
