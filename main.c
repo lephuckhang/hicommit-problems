@@ -9,12 +9,11 @@ int main(void) {
 
     scanf("%d", &x);
 
-    for (int i = 0; i < n; i++) {
+    for (int i = 0; i < n - 1; i++) {
         if (a[i] == x) {
             if (found) printf(" ");
             printf("%d", i);
             found = 1;
-            break;
         }
     }
 
