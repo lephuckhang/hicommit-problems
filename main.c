@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    int n, a[100];
+    int n, a[100], b[100];
 
     scanf("%d", &n);
 
@@ -9,18 +9,15 @@ int main(void) {
         scanf("%d", &a[i]);
     }
 
-    for (int i = 0; i < n / 2; i++) {
-        int temp = a[i];
-
-        a[i] = a[n - 1 - i];
-        a[n - 1 - i] = temp;
+    for (int i = 0; i < n; i++) {
+        b[i] = a[n - 1 - i];
     }
 
     for (int i = 0; i < n; i++) {
         if (i > 0)
             printf(" ");
 
-        printf("%d", a[i]);
+        printf("%d", b[i]);
     }
 
     printf("\n");
