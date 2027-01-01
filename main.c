@@ -1,27 +1,24 @@
 #include <stdio.h>
 
-void reverseInput(int n) {
-    if (n == 0)
-        return;
-
-    int x;
-
-    scanf("%d", &x);
-
-    reverseInput(n - 1);
-
-    if (n > 1)
-        printf(" ");
-
-    printf("%d", x);
-}
-
 int main(void) {
-    int n;
+    int n, a[100];
 
     scanf("%d", &n);
 
-    reverseInput(n);
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &a[i]);
+    }
+
+    int i = n - 1;
+
+    while (i >= 0) {
+        printf("%d", a[i]);
+
+        if (i > 0)
+            printf(" ");
+
+        i--;
+    }
 
     printf("\n");
 
