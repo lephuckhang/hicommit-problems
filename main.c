@@ -15,7 +15,7 @@ long long sumEven(int a[], int n) {
 
     for (int i = 0; i < n; i++)
         if (a[i] % 2 == 0)
-            sum = a[i];
+            sum += a[i];
 
     return sum;
 }
@@ -28,7 +28,9 @@ int main(void) {
     for (int i = 0; i < n; i++)
         scanf("%d", &a[i]);
 
-    printf("%d %lld\n", countEven(a, n), sumEven(a, n));
+    printf("%d %lld\n",
+           countEven(a, n - 1),
+           sumEven(a, n - 1));
 
     return 0;
 }
