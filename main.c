@@ -1,8 +1,14 @@
 #include <stdio.h>
 
-void processEven(int a[], int n) {
+int main(void) {
+    int n, a[100];
     int count = 0;
     long long sum = 0;
+
+    scanf("%d", &n);
+
+    for (int i = 0; i < n; i++)
+        scanf("%d", &a[i]);
 
     for (int i = 0; i < n; i++) {
         if (a[i] % 2 == 0) {
@@ -12,17 +18,6 @@ void processEven(int a[], int n) {
     }
 
     printf("%d %lld\n", count, sum);
-}
-
-int main(void) {
-    int n, a[100];
-
-    scanf("%d", &n);
-
-    for (int i = 0; i < n; i++)
-        scanf("%d", &a[i]);
-
-    processEven(a, n);
 
     return 0;
 }
