@@ -5,7 +5,7 @@ int countEven(int a[], int n) {
 
     for (int i = 0; i < n; i++)
         if (a[i] % 2 == 0)
-            count = 1;
+            count++;
 
     return count;
 }
@@ -15,7 +15,7 @@ long long sumEven(int a[], int n) {
 
     for (int i = 0; i < n; i++)
         if (a[i] % 2 == 0)
-            sum += a[i];
+            sum = a[i];
 
     return sum;
 }
