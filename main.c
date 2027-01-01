@@ -8,10 +8,10 @@ int main(void) {
     for (int i = 0; i < n; i++)
         scanf("%d", &a[i]);
 
-    int max = a[0];
-    int pos = 0;
+    int max = a[n > 1 ? 1 : 0];
+    int pos = n > 1 ? 1 : 0;
 
-    for (int i = 1; i < n - 1; i++) {
+    for (int i = 2; i < n; i++) {
         if (a[i] > max) {
             max = a[i];
             pos = i;
