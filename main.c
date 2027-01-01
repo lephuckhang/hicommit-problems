@@ -18,7 +18,7 @@ int main(void) {
         }
     }
 
-    printf("%d %d\n", max, pos);
+    printf("%d %d\n", max, a[pos]);
 
     return 0;
 }
