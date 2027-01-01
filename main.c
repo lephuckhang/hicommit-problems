@@ -1,55 +1,22 @@
 #include <stdio.h>
-#include <stdlib.h>
-
-typedef struct Node {
-    int val;
-    struct Node *next;
-} Node;
 
 int main(void) {
-    int n, x, found = 0;
-    Node *head = NULL, *tail = NULL;
+    int n, a[100], x, found = 0;
 
     scanf("%d", &n);
-
-    for (int i = 0; i < n; i++) {
-        Node *q = malloc(sizeof *q);
-
-        if (!q) {
-            while (head) {
-                q = head;
-                head = head->next;
-                free(q);
-            }
-            return 1;
-        }
-
-        scanf("%d", &q->val);
-        q->next = NULL;
-
-        if (tail)
-            tail->next = q;
-        else
-            head = q;
-
-        tail = q;
-    }
+    for (int i = 0; i < n; i++)
+        scanf("%d", &a[i]);
 
     scanf("%d", &x);
 
     int i = 0;
 
-    while (head) {
-        Node *q = head;
-
-        if (q->val == x) {
+    while (i < n) {
+        if (a[i] == x) {
             if (found) printf(" ");
             printf("%d", i);
             found = 1;
         }
-
-        head = q->next;
-        free(q);
         i++;
     }
 
