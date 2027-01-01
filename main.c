@@ -3,7 +3,7 @@
 int countEven(int a[], int n) {
     int count = 0;
 
-    for (int i = 1; i < n; i++)
+    for (int i = 0; i < n - 1; i++)
         if (a[i] % 2 == 0)
             count++;
 
@@ -13,7 +13,7 @@ int countEven(int a[], int n) {
 long long sumEven(int a[], int n) {
     long long sum = 0;
 
-    for (int i = 1; i < n; i++)
+    for (int i = 0; i < n - 1; i++)
         if (a[i] % 2 == 0)
             sum += a[i];
 
