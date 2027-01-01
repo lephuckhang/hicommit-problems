@@ -12,13 +12,13 @@ int main(void) {
     int pos = 0;
 
     for (int i = 1; i < n; i++) {
-        if (a[i] > max) {
+        if (a[i] >= max) {
             max = a[i];
             pos = i;
         }
     }
 
-    printf("%d %d\n", max, a[pos]);
+    printf("%d %d\n", max, pos);
 
     return 0;
 }
