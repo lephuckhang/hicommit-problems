@@ -1,23 +1,17 @@
 #include <stdio.h>
 
-int countEven(int a[], int n) {
+void processEven(int a[], int n) {
     int count = 0;
-
-    for (int i = 0; i < n; i++)
-        if (a[i] % 2 == 0 && a[i] > 0)
-            count++;
-
-    return count;
-}
-
-long long sumEven(int a[], int n) {
     long long sum = 0;
 
-    for (int i = 0; i < n; i++)
-        if (a[i] % 2 == 0 && a[i] > 0)
+    for (int i = 0; i < n; i++) {
+        if (a[i] % 2 == 0) {
+            count++;
             sum += a[i];
+        }
+    }
 
-    return sum;
+    printf("%d %lld\n", count, sum);
 }
 
 int main(void) {
@@ -28,7 +22,7 @@ int main(void) {
     for (int i = 0; i < n; i++)
         scanf("%d", &a[i]);
 
-    printf("%d %lld\n", countEven(a, n), sumEven(a, n));
+    processEven(a, n);
 
     return 0;
 }
