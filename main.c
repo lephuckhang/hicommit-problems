@@ -9,7 +9,7 @@ int main(void) {
 
     scanf("%d", &x);
 
-    for (int i = n - 1; i >= 0; i--) {
+    for (int i = 0; i < n; i++) {
         if (a[i] == x) {
             if (found) printf(" ");
             printf("%d", i);
@@ -17,7 +17,7 @@ int main(void) {
         }
     }
 
-    if (!found) printf("-1");
+    if (!found) printf("0");
     printf("\n");
     return 0;
 }
