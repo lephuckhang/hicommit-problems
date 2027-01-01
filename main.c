@@ -1,15 +1,17 @@
 #include <stdio.h>
 
 int main(void) {
-    int n, prev, curr, ok = 1;
+    int n, a[100], ok = 1;
 
     scanf("%d", &n);
-    scanf("%d", &prev);
+    for (int i = 0; i < n; i++)
+        scanf("%d", &a[i]);
 
-    for (int i = 1; i < n; i++) {
-        scanf("%d", &curr);
-        if (prev >= curr) ok = 0;
-        prev = curr;
+    int i = 1;
+    while (i < n && ok) {
+        if (a[i - 1] >= a[i])
+            ok = 0;
+        i++;
     }
 
     printf("%d\n", ok);
