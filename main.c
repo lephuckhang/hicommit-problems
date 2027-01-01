@@ -7,8 +7,8 @@ int main(void) {
     for (int i = 0; i < n; i++)
         scanf("%d", &a[i]);
 
-    for (int i = 0; i < n - 1; i++) {
-        if (a[i] > a[i + 1]) {
+    for (int i = 0; i < n - 2; i++) {
+        if (a[i] >= a[i + 1]) {
             ok = 0;
             break;
         }
