@@ -1,14 +1,18 @@
 #include <stdio.h>
 
-int removeAll(int a[], int n, int x) {
-    int m = 0;
+void removeAll(int a[], int *n, int x) {
+    int i = 0;
 
-    for (int i = 0; i < n; i++) {
-        if (a[i] != x)
-            a[m++] = a[i];
+    while (i < *n) {
+        if (a[i] == x) {
+            for (int j = i; j < *n - 1; j++)
+                a[j] = a[j + 1];
+
+            (*n)--;
+        } else {
+            i++;
+        }
     }
-
-    return m;
 }
 
 int main(void) {
@@ -20,7 +24,7 @@ int main(void) {
 
     scanf("%d", &x);
 
-    n = removeAll(a, n - 1, x);
+    removeAll(a, &n, x);
 
     printf("%d\n", n);
     if (n > 0) {
