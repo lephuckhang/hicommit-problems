@@ -1,14 +1,11 @@
 #include <stdio.h>
 
 int removeAll(int a[], int n, int x) {
-    for (int i = 0; i < n; i++) {
-        if (a[i] == x) {
-            for (int j = i; j < n - 1; j++)
-                a[j] = a[j + 1];
+    int m = 0;
 
-            n--;
-            break;
-        }
+    for (int i = 0; i < n; i++) {
+        if (a[i] != x)
+            a[m++] = a[i];
     }
 
     return n;
