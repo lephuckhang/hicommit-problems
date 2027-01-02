@@ -1,11 +1,11 @@
 #include <stdio.h>
 
 int insert(int a[], int n, int k, int x) {
-    for (int i = n; i > k + 1; i--)
+    for (int i = n; i > k; i--)
         a[i] = a[i - 1];
 
     a[k] = x;
-    return n + 1;
+    return n;
 }
 
 int main(void) {
