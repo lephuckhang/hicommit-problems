@@ -1,8 +1,6 @@
 #include <stdio.h>
 
 int insert(int a[], int n, int k, int x) {
-    if (k == n) k = n - 1;
-
     for (int i = n; i > k; i--)
         a[i] = a[i - 1];
 
@@ -19,7 +17,7 @@ int main(void) {
 
     scanf("%d%d", &k, &x);
 
-    n = insert(a, n, k, x);
+    n = insert(a, n - 1, k, x);
 
     printf("%d\n", n);
     for (int i = 0; i < n; i++)
