@@ -1,5 +1,19 @@
 #include <stdio.h>
 
+int removeAll(int a[], int n, int x) {
+    int b[100], m = 0;
+
+    for (int i = 0; i < n; i++) {
+        if (a[i] != x)
+            b[m++] = a[i];
+    }
+
+    for (int i = 0; i < m; i++)
+        a[i] = b[i];
+
+    return m;
+}
+
 int main(void) {
     int n, a[100], x;
 
@@ -9,13 +23,7 @@ int main(void) {
 
     scanf("%d", &x);
 
-    int m = 0;
-    for (int i = 0; i < n; i++) {
-        if (a[i] != x)
-            a[m++] = a[i];
-    }
-
-    n = m;
+    n = removeAll(a, n, x);
 
     printf("%d\n", n);
     if (n > 0) {
