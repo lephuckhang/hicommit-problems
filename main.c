@@ -1,20 +1,5 @@
 #include <stdio.h>
 
-void removeAll(int a[], int *n, int x) {
-    int i = 0;
-
-    while (i < *n) {
-        if (a[i] == x) {
-            for (int j = i; j < *n - 1; j++)
-                a[j] = a[j + 1];
-
-            (*n)--;
-        } else {
-            i++;
-        }
-    }
-}
-
 int main(void) {
     int n, a[100], x;
 
@@ -24,7 +9,13 @@ int main(void) {
 
     scanf("%d", &x);
 
-    removeAll(a, &n, x);
+    int m = 0;
+    for (int i = 0; i < n; i++) {
+        if (a[i] != x)
+            a[m++] = a[i];
+    }
+
+    n = m;
 
     printf("%d\n", n);
     if (n > 0) {
