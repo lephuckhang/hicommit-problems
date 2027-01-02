@@ -1,11 +1,11 @@
 #include <stdio.h>
 
-int insert(int a[], int n, int k, int x) {
-    for (int i = n; i > k; i--)
+void insert(int a[], int *n, int k, int x) {
+    for (int i = *n; i > k; i--)
         a[i] = a[i - 1];
 
     a[k] = x;
-    return n + 1;
+    (*n)++;
 }
 
 int main(void) {
@@ -17,7 +17,7 @@ int main(void) {
 
     scanf("%d%d", &k, &x);
 
-    n = insert(a, n - 1, k, x);
+    insert(a, &n, k, x);
 
     printf("%d\n", n);
     for (int i = 0; i < n; i++)
