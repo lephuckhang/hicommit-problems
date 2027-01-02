@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 int insert(int a[], int n, int k, int x) {
-    for (int i = n; i > k; i--)
-        a[i] = a[i - 1];
+    for (int i = k; i < n; i++)
+        a[i + 1] = a[i];
 
     a[k] = x;
     return n + 1;
