@@ -1,6 +1,9 @@
 #include <stdio.h>
 
 int insert(int a[], int n, int k, int x) {
+    for (int i = n; i > k + 1; i--)
+        a[i] = a[i - 1];
+
     a[k] = x;
     return n + 1;
 }
